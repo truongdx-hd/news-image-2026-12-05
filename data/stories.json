@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-05",
+ "weekday": "Saturday",
+ "note": "Events of Saturday 5 December 2026, or first reported that day. Status: confirmed = established by several outlets or on the record; official = statement or figure from a government, court, police or company; reported = media report, details may change; claim = assertion by one party, not independently verified.",
+ "stories": [
+  {
+   "tier": "lead",
+   "art": "mine",
+   "region": "Asia",
+   "lon": 62.3,
+   "lat": 29.1,
+   "headline": "Militants storm Pakistan mine: 8 killed",
+   "sub": "Separatist gunmen took hostages at Reko Diq in Balochistan; two Australians and a South African among the dead. Attackers killed.",
+   "status": "reported",
+   "outlet": "BBC, DW, Al Jazeera",
+   "source": "https://www.bbc.com/news/articles/cm782xw1dw56o"
+  },
+  {
+   "tier": "lead",
+   "art": "gavel",
+   "region": "Americas",
+   "lon": -97.8,
+   "lat": 31.1,
+   "headline": "US Army executes Fort Hood gunman",
+   "sub": "Nidal Hasan, who killed 13 in 2009, shot by firing squad: first US military execution since 1961.",
+   "status": "confirmed",
+   "outlet": "BBC, Al Jazeera",
+   "source": "https://www.bbc.com/news/articles/cv8e0507432jo"
+  },
+  {
+   "tier": "lead",
+   "art": "marbles",
+   "region": "Africa",
+   "lon": -16.6,
+   "lat": 13.4,
+   "headline": "The Gambia votes for president",
+   "sub": "Adama Barrow seeks a third term as voters drop marbles into drums amid a cost-of-living crisis.",
+   "status": "confirmed",
+   "outlet": "AP, Al Jazeera",
+   "source": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
+  },
+  {
+   "tier": "card",
+   "art": "roadblock",
+   "region": "Middle East",
+   "lon": 35.5,
+   "lat": 33.9,
+   "headline": "Hezbollah vows fight to defend its existence",
+   "sub": "Lebanon protests over disarmament",
+   "status": "official",
+   "outlet": "Lebanon",
+   "source": "https://www.bbc.com/news/articles/cklyezl0e366o"
+  },
+  {
+   "tier": "card",
+   "art": "podium",
+   "region": "Middle East",
+   "lon": 51.5,
+   "lat": 25.3,
+   "headline": "MI6 chief warns of a \"world of unpeace\"",
+   "sub": "Accuses Russia of sabotage",
+   "status": "official",
+   "outlet": "Doha",
+   "source": "https://www.bbc.com/news/articles/c63rgz4d957qo"
+  },
+  {
+   "tier": "card",
+   "art": "jet",
+   "region": "Middle East",
+   "lon": 56.3,
+   "lat": 26.6,
+   "headline": "Iran says friendly fire downed US F-16",
+   "sub": "Jet lost near Hormuz on Friday",
+   "status": "claim",
+   "outlet": "Iran military",
+   "source": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz"
+  },
+  {
+   "tier": "card",
+   "art": "village",
+   "region": "Africa",
+   "lon": 9,
+   "lat": 9.2,
+   "headline": "Gunmen kill at least 30 in Nigeria villages",
+   "sub": "Thousands flee in Plateau State",
+   "status": "reported",
+   "outlet": "Nigeria",
+   "source": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria"
+  },
+  {
+   "tier": "card",
+   "art": "bitcoin",
+   "region": "Markets",
+   "lon": -74,
+   "lat": 40.7,
+   "headline": "Bitcoin below $41,000 on AI fears",
+   "sub": "Halved in a month",
+   "status": "reported",
+   "outlet": "CNBC",
+   "source": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+  },
+  {
+   "tier": "card",
+   "art": "lock",
+   "region": "Americas",
+   "lon": -77,
+   "lat": 38.9,
+   "headline": "AI firms say they found encryption flaws",
+   "sub": "OpenAI, Anthropic: led to NSA warning",
+   "status": "claim",
+   "outlet": "USA",
+   "source": "https://www.bbc.com/news/articles/ckreg03197ygo"
+  },
+  {
+   "tier": "card",
+   "art": "f1",
+   "region": "Middle East",
+   "lon": 54.6,
+   "lat": 24.5,
+   "headline": "Hadjar takes first F1 pole in Abu Dhabi",
+   "sub": "Red Bull, season finale",
+   "status": "confirmed",
+   "outlet": "Abu Dhabi",
+   "source": "https://www.bbc.com/sport/formula1/articles/cqzjrg23mkm9o"
+  },
+  {
+   "tier": "card",
+   "art": "bus",
+   "region": "Europe",
+   "lon": -2.3,
+   "lat": 53.5,
+   "headline": "Fans block Man Utd bus: 95-min delay",
+   "sub": "United then beat Coventry 3-1",
+   "status": "confirmed",
+   "outlet": "England",
+   "source": "https://www.bbc.com/sport/football"
+  },
+  {
+   "tier": "card",
+   "art": "mic",
+   "region": "Americas",
+   "lon": -77,
+   "lat": 38.9,
+   "headline": "Trump pardons Billie Holiday",
+   "sub": "Jazz singer jailed in 1947",
+   "status": "official",
+   "outlet": "USA",
+   "source": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
+  },
+  {
+   "tier": "card",
+   "art": "court",
+   "region": "Americas",
+   "lon": -74,
+   "lat": 40.7,
+   "headline": "Mangione: \"I am not a hero\"",
+   "sub": "Lawyers ask for 25-year term",
+   "status": "official",
+   "outlet": "court filing",
+   "source": "https://www.bbc.com/news/articles/crgj3zn13qy1o"
+  },
+  {
+   "tier": "card",
+   "art": "yemen",
+   "region": "Middle East",
+   "lon": 44.2,
+   "lat": 15.4,
+   "headline": "Saudi-led coalition launches Houthi operation",
+   "sub": "Fighting escalates in Yemen",
+   "status": "official",
+   "outlet": "Yemen",
+   "source": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972"
+  },
+  {
+   "tier": "card",
+   "art": "ball",
+   "region": "Europe",
+   "lon": -6.3,
+   "lat": 53.3,
+   "headline": "Ireland women seal World Cup place",
+   "sub": "Beat Poland before record crowd",
+   "status": "confirmed",
+   "outlet": "Dublin",
+   "source": "https://www.bbc.com/sport/football/articles/ckq6eq0een5ro"
+  },
+  {
+   "tier": "list",
+   "region": "Americas",
+   "lon": -117,
+   "lat": 34.2,
+   "headline": "Trump renames California forest after John Wayne",
+   "status": "official",
+   "source": "https://www.bbc.com/news/articles/c67423j09vwzo"
+  },
+  {
+   "tier": "list",
+   "region": "Americas",
+   "lon": -82.4,
+   "lat": 23.1,
+   "headline": "Cuba condemns leaflet plane as \"provocation\"",
+   "status": "official",
+   "source": "https://www.bbc.com/news/articles/cm894q94xy08o"
+  },
+  {
+   "tier": "list",
+   "region": "Americas",
+   "lon": -66.9,
+   "lat": 10.5,
+   "headline": "Stones thrown at Machado's convoy, Venezuela",
+   "status": "reported",
+   "source": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+  },
+  {
+   "tier": "list",
+   "region": "Americas",
+   "lon": -121.9,
+   "lat": 37.4,
+   "headline": "Nvidia's late 10-Q filing adds to investor unease",
+   "status": "reported",
+   "source": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+  },
+  {
+   "tier": "list",
+   "region": "Americas",
+   "lon": -90.2,
+   "lat": 38.6,
+   "headline": "Huge fire engulfs two St Louis warehouses",
+   "status": "reported",
+   "source": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis"
+  },
+  {
+   "tier": "list",
+   "region": "Europe",
+   "lon": 30.5,
+   "lat": 50.4,
+   "headline": "EU: Russian strikes on Ukraine may be war crimes",
+   "status": "official",
+   "source": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246"
+  },
+  {
+   "tier": "list",
+   "region": "Europe",
+   "lon": 2.35,
+   "lat": 48.9,
+   "headline": "France to halve tourist visas for Russians",
+   "status": "official",
+   "source": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference"
+  },
+  {
+   "tier": "list",
+   "region": "Europe",
+   "lon": 23.7,
+   "lat": 38,
+   "headline": "Cyber-attack takes Greek tax website offline",
+   "status": "official",
+   "source": "https://www.bbc.com/news/articles/c615ex72kw9ko"
+  },
+  {
+   "tier": "list",
+   "region": "Europe",
+   "lon": 1.4,
+   "lat": 51,
+   "headline": "Two men die in Channel crossing attempt",
+   "status": "official",
+   "source": "https://www.bbc.com/news/articles/c6x2eg3k37dvo"
+  },
+  {
+   "tier": "list",
+   "region": "Europe",
+   "lon": 12.5,
+   "lat": 41.9,
+   "headline": "Rome: 1,000+ march against anti-Semitism law",
+   "status": "reported",
+   "source": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome"
+  },
+  {
+   "tier": "list",
+   "region": "Europe",
+   "lon": 20.5,
+   "lat": 44.8,
+   "headline": "Serbia students vow halt to arms sales to Israel",
+   "status": "claim",
+   "source": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement"
+  },
+  {
+   "tier": "list",
+   "region": "Europe",
+   "lon": -0.19,
+   "lat": 51.48,
+   "headline": "Football: Chelsea beat 10-man Liverpool 3-0",
+   "status": "confirmed",
+   "source": "https://www.bbc.com/sport/football/articles/cqx"
+  },
+  {
+   "tier": "list",
+   "region": "Europe",
+   "lon": -1.1,
+   "lat": 53.96,
+   "headline": "Snooker: Judd Trump into 3rd UK final in a row",
+   "status": "confirmed",
+   "source": "https://www.bbc.com/sport/snooker/articles/cve87wg8zgk6o"
+  },
+  {
+   "tier": "list",
+   "region": "Middle East",
+   "lon": 51.4,
+   "lat": 35.7,
+   "headline": "Iran's Araghchi: \"US war goals have failed\"",
+   "status": "claim",
+   "source": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution"
+  },
+  {
+   "tier": "list",
+   "region": "Middle East",
+   "lon": 35.2,
+   "lat": 31.8,
+   "headline": "Israel: Eisenkot nears govt deal before 6 Dec deadline",
+   "status": "reported",
+   "source": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government"
+  },
+  {
+   "tier": "list",
+   "region": "Middle East",
+   "lon": 51.2,
+   "lat": 25,
+   "headline": "Qatar: Hormuz disruption cost \"billions\"",
+   "status": "official",
+   "source": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+  },
+  {
+   "tier": "list",
+   "region": "Middle East",
+   "lon": 35.5,
+   "lat": 33.85,
+   "headline": "Lebanon: TV reporter hit by rubber bullets live",
+   "status": "reported",
+   "source": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air"
+  },
+  {
+   "tier": "list",
+   "region": "Asia & Oceania",
+   "lon": 166.9,
+   "lat": -0.5,
+   "headline": "Nauru orders HIV tests for travellers from Fiji",
+   "status": "official",
+   "source": "https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji"
+  },
+  {
+   "tier": "list",
+   "region": "Asia & Oceania",
+   "lon": 77.1,
+   "lat": 28.6,
+   "headline": "India: cash-strapped SpiceJet halts flights",
+   "status": "reported",
+   "source": "https://www.dw.com/en/bland-times-for-india-s-spicejet-airline-halts-flights-over-cash-woes/live-80147575"
+  },
+  {
+   "tier": "list",
+   "region": "Asia & Oceania",
+   "lon": 71.6,
+   "lat": 34,
+   "headline": "Rare white lion cubs on show in Peshawar zoo",
+   "status": "reported",
+   "source": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors"
+  },
+  {
+   "tier": "list",
+   "region": "Africa",
+   "lon": 15,
+   "lat": 13.5,
+   "headline": "Niger expels 1,000+ Arab residents to Chad",
+   "status": "reported",
+   "source": "https://www.france24.com/en/why-are-niger-s-arab-communities-being-forced-out-of-the-country"
+  },
+  {
+   "tier": "list",
+   "region": "Africa",
+   "lon": 3,
+   "lat": 36.7,
+   "headline": "UNESCO lists Algeria's zellige; Morocco angry",
+   "status": "reported",
+   "source": "https://www.france24.com/en/unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moroccan-tensions"
+  }
+ ]
+}
