@@ -249,6 +249,15 @@
   {
    "tier": "list",
    "region": "Europe",
+   "lon": 13.4,
+   "lat": 52.5,
+   "headline": "Germany seeks China, Pakistan help on Ukraine",
+   "status": "official",
+   "source": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897"
+  },
+  {
+   "tier": "list",
+   "region": "Europe",
    "lon": 23.7,
    "lat": 38,
    "headline": "Cyber-attack takes Greek tax website offline",
@@ -338,6 +347,15 @@
   },
   {
    "tier": "list",
+   "region": "Middle East",
+   "lon": 51.5,
+   "lat": 25.3,
+   "headline": "Doha Forum: 7,000 delegates, 126 nations",
+   "status": "reported",
+   "source": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt"
+  },
+  {
+   "tier": "list",
    "region": "Asia & Oceania",
    "lon": 166.9,
    "lat": -0.5,
@@ -371,6 +389,15 @@
    "headline": "Niger: 1,000+ Arab residents expelled to Chad",
    "status": "reported",
    "source": "https://www.france24.com/en/why-are-niger-s-arab-communities-being-forced-out-of-the-country"
+  },
+  {
+   "tier": "list",
+   "region": "Africa",
+   "lon": 32.6,
+   "lat": 0.35,
+   "headline": "Uganda: lawsuit over missing activist Opoloje",
+   "status": "reported",
+   "source": "https://www.france24.com/en/missing-in-uganda-where-is-human-rights-activist-praise-alokin-opoloje"
   },
   {
    "tier": "list",

@@ -148,14 +148,14 @@ body{width:1024px;height:1024px;overflow:hidden;background:#f4f1ea;font-family:U
 .lab{display:flex;align-items:center;gap:4px;font-size:11.5px;color:#555;margin:0 10px}
 .lab b{font-weight:700}
 .cards{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:8px 16px 0}
-.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;height:156px;position:relative}
-.card .art{height:76px}.card h3{text-wrap:balance;font-size:14.5px;line-height:1.14;margin:5px 7px 1px;letter-spacing:-.2px}
+.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;height:150px;position:relative}
+.card .art{height:72px}.card h3{text-wrap:balance;font-size:14.5px;line-height:1.14;margin:5px 7px 1px;letter-spacing:-.2px}
 .card p{font-size:11.5px;color:#444;margin:0 7px;white-space:nowrap;overflow:hidden}
 .card .lab{position:absolute;bottom:5px;left:0;margin:0 7px;font-size:10.5px}.card .chip{width:13px;height:13px;font-size:10px;line-height:13px}
 .also{padding:7px 16px 0}.also>h5{font-size:14px;letter-spacing:1.5px;border-bottom:2px solid #15181d;padding-bottom:2px;margin-bottom:3px}
 .cols{display:flex;gap:18px}.col{flex:1}
 h4{font-size:11.5px;letter-spacing:1.2px;color:#b3261e;text-transform:uppercase;margin-top:2px}
-.li{display:flex;gap:6px;align-items:center;font-size:13.8px;line-height:20.4px;white-space:nowrap}
+.li{display:flex;gap:6px;align-items:center;font-size:13.8px;line-height:19.5px;white-space:nowrap}
 .foot{position:absolute;bottom:4px;left:16px;right:16px;font-size:10px;color:#666}
 </style></head><body>
 <div class="top"><div class="wd">${wd}</div><div class="dm">${dm}</div>
