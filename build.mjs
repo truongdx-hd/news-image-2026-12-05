@@ -107,15 +107,19 @@ const MW = 330, MH = 132, LON0 = -170, LAT0 = 80, K = MW / 350;
 const P = (lon, lat) => [((lon - LON0) * K).toFixed(1), ((LAT0 - lat) * K).toFixed(1)];
 const map = () => {
   const land = LAND.map((p) => `<polygon points="${p.split(' ').map((q) => P(...q.split(',').map(Number)).join(',')).join(' ')}"/>`).join('');
-  const dots = S.filter((s) => s.tier !== 'lead').map((s) => { const [x, y] = P(s.lon, s.lat); return `<circle cx="${x}" cy="${y}" r="4"/>`; }).join('');
+  const dots = S.filter((s) => s.tier !== 'lead').map((s) => {
+    const [x, y] = P(s.lon, s.lat);
+    return `<circle cx="${x}" cy="${y}" r="${s.tier === 'card' ? 4.6 : 3.6}"/>`;
+  }).join('');
   const leads = S.filter((s) => s.tier === 'lead').map((s, i) => { const [x, y] = P(s.lon, s.lat); return `<circle cx="${x}" cy="${y}" r="8" fill="#e8333a" stroke="#fff" stroke-width="1.5"/><text x="${x}" y="${+y + 4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${i + 1}</text>`; }).join('');
-  return `<svg class="map" viewBox="0 0 ${MW} ${MH}"><g fill="#33496a">${land}</g><g fill="#ffd23f" stroke="#0d1726" stroke-width=".8">${dots}</g>${leads}</svg>`;
+  return `<svg class="map" viewBox="0 0 ${MW} ${MH}"><g fill="#47658d" stroke="#5b7aa3" stroke-width=".6">${land}</g><g fill="#ffd23f" stroke="#0d1726" stroke-width=".8">${dots}</g>${leads}</svg>`;
 };
 
 // ---------- page ----------
 const day = new Date(`${data.date}T12:00:00Z`);
 const wd = day.toLocaleDateString('en-GB', { weekday: 'long', timeZone: 'UTC' }).toUpperCase();
 const dm = day.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).toUpperCase();
+const title = (u) => u.toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase());
 const leads = S.filter((s) => s.tier === 'lead');
 const cards = S.filter((s) => s.tier === 'card');
 const list = S.filter((s) => s.tier === 'list');
@@ -143,19 +147,21 @@ body{width:1024px;height:1024px;overflow:hidden;background:#f4f1ea;font-family:U
 .lead .pic{position:relative}.art{display:block;width:100%}
 .num{position:absolute;left:8px;top:8px;width:30px;height:30px;border-radius:50%;background:#e8333a;color:#fff;font:700 19px/30px Ubuntu;text-align:center;font-style:normal;border:2px solid #fff}
 .l0{width:476px}.l0 .art{height:148px}.l1,.l2{width:250px}.l1 .art,.l2 .art{height:118px}
-.lead h2{text-wrap:balance;font-size:27px;line-height:1.08;margin:7px 10px 3px;letter-spacing:-.3px}.l1 h2,.l2 h2{font-size:19.5px}
+.lead h2{font-size:27px;line-height:1.08;margin:7px 10px 3px;letter-spacing:-.3px;text-wrap:balance}
+.l1 h2,.l2 h2{font-size:19.5px}
 .lead p{font-size:13.5px;line-height:1.28;color:#333;margin:0 10px 4px}
 .lab{display:flex;align-items:center;gap:4px;font-size:11.5px;color:#555;margin:0 10px}
 .lab b{font-weight:700}
 .cards{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:8px 16px 0}
-.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;height:150px;position:relative}
-.card .art{height:72px}.card h3{text-wrap:balance;font-size:14.5px;line-height:1.14;margin:5px 7px 1px;letter-spacing:-.2px}
+.card{position:relative;height:150px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;border-top:3px solid #0d1726}
+.card .art{height:73px}
+.card h3{font-size:14.5px;line-height:1.14;margin:4px 7px 1px;letter-spacing:-.2px;text-wrap:balance}
 .card p{font-size:11.5px;color:#444;margin:0 7px;white-space:nowrap;overflow:hidden}
 .card .lab{position:absolute;bottom:5px;left:0;margin:0 7px;font-size:10.5px}.card .chip{width:13px;height:13px;font-size:10px;line-height:13px}
 .also{padding:7px 16px 0}.also>h5{font-size:14px;letter-spacing:1.5px;border-bottom:2px solid #15181d;padding-bottom:2px;margin-bottom:3px}
 .cols{display:flex;gap:18px}.col{flex:1}
 h4{font-size:11.5px;letter-spacing:1.2px;color:#b3261e;text-transform:uppercase;margin-top:2px}
-.li{display:flex;gap:6px;align-items:center;font-size:13.8px;line-height:19.5px;white-space:nowrap}
+.li{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:13.8px;line-height:19.6px}
 .foot{position:absolute;bottom:4px;left:16px;right:16px;font-size:10px;color:#666}
 </style></head><body>
 <div class="top"><div class="wd">${wd}</div><div class="dm">${dm}</div>
@@ -164,7 +170,7 @@ ${map()}<div class="mapcap">WHERE IT HAPPENED · 1-3 = TOP STORIES</div></div>
 <div class="leads">${leadHtml}</div>
 <div class="cards">${cardHtml}</div>
 <div class="also"><h5>ALSO ON ${wd} ${dm.replace(/ \d{4}$/, '')}</h5><div class="cols">${listHtml}</div></div>
-<div class="foot">Events of Saturday 5 December 2026 (any time zone) or first reported that day. Sources: BBC, Al Jazeera, DW, France 24, AP, AFP, CNBC, NPR, NYT (links in data/stories.json).</div>
+<div class="foot">Covers events of ${title(wd)} ${title(dm)} in any time zone, or first reported that day. Sources: BBC, Al Jazeera, DW, France 24, AP, AFP, CNBC, NPR, NYT (links in data/stories.json).</div>
 </body></html>`;
 writeFileSync(`${dir}/page.html`, html);
 console.log(`page.html: ${S.length} stories, ${leads.length + cards.length} illustrated`);
