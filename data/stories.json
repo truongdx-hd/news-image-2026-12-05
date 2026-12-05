@@ -9,7 +9,7 @@
    "region": "Asia",
    "lon": 62.3,
    "lat": 29.1,
-   "headline": "Militants storm Pakistan mine: 8 killed",
+   "headline": "8 killed as militants storm Pakistan mine",
    "sub": "Separatist gunmen took hostages at Reko Diq in Balochistan; two Australians and a South African among the dead. Attackers killed.",
    "status": "reported",
    "outlet": "BBC, DW, Al Jazeera",
@@ -45,8 +45,8 @@
    "region": "Middle East",
    "lon": 35.5,
    "lat": 33.9,
-   "headline": "Hezbollah vows fight to defend its existence",
-   "sub": "Lebanon protests over disarmament",
+   "headline": "Hezbollah vows campaign to survive",
+   "sub": "Protests over disarmament",
    "status": "official",
    "outlet": "Lebanon",
    "source": "https://www.bbc.com/news/articles/cklyezl0e366o"
@@ -70,7 +70,7 @@
    "lon": 56.3,
    "lat": 26.6,
    "headline": "Iran says friendly fire downed US F-16",
-   "sub": "Jet lost near Hormuz on Friday",
+   "sub": "US jet lost near Hormuz",
    "status": "claim",
    "outlet": "Iran military",
    "source": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz"
@@ -82,7 +82,7 @@
    "lon": 9,
    "lat": 9.2,
    "headline": "Gunmen kill at least 30 in Nigeria villages",
-   "sub": "Thousands flee in Plateau State",
+   "sub": "Thousands flee homes",
    "status": "reported",
    "outlet": "Nigeria",
    "source": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria"
@@ -105,8 +105,8 @@
    "region": "Americas",
    "lon": -77,
    "lat": 38.9,
-   "headline": "AI firms say they found encryption flaws",
-   "sub": "OpenAI, Anthropic: led to NSA warning",
+   "headline": "AI labs: we found encryption flaws",
+   "sub": "Say it led to NSA warning",
    "status": "claim",
    "outlet": "USA",
    "source": "https://www.bbc.com/news/articles/ckreg03197ygo"
@@ -130,7 +130,7 @@
    "lon": -2.3,
    "lat": 53.5,
    "headline": "Fans block Man Utd bus: 95-min delay",
-   "sub": "United then beat Coventry 3-1",
+   "sub": "Then won 3-1 v Coventry",
    "status": "confirmed",
    "outlet": "England",
    "source": "https://www.bbc.com/sport/football"
@@ -153,8 +153,8 @@
    "region": "Americas",
    "lon": -74,
    "lat": 40.7,
-   "headline": "Mangione: \"I am not a hero\"",
-   "sub": "Lawyers ask for 25-year term",
+   "headline": "Mangione says he is \"not a hero\"",
+   "sub": "Asks for 25-year maximum",
    "status": "official",
    "outlet": "court filing",
    "source": "https://www.bbc.com/news/articles/crgj3zn13qy1o"
@@ -165,8 +165,8 @@
    "region": "Middle East",
    "lon": 44.2,
    "lat": 15.4,
-   "headline": "Saudi-led coalition launches Houthi operation",
-   "sub": "Fighting escalates in Yemen",
+   "headline": "Saudi-led op against Yemen’s Houthis",
+   "sub": "Hostilities escalate",
    "status": "official",
    "outlet": "Yemen",
    "source": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972"
@@ -178,7 +178,7 @@
    "lon": -6.3,
    "lat": 53.3,
    "headline": "Ireland women seal World Cup place",
-   "sub": "Beat Poland before record crowd",
+   "sub": "Beat Poland, record crowd",
    "status": "confirmed",
    "outlet": "Dublin",
    "source": "https://www.bbc.com/sport/football/articles/ckq6eq0een5ro"
@@ -314,7 +314,7 @@
    "region": "Middle East",
    "lon": 35.2,
    "lat": 31.8,
-   "headline": "Israel: Eisenkot nears govt deal before 6 Dec deadline",
+   "headline": "Israel: Eisenkot nears 6 Dec govt deadline",
    "status": "reported",
    "source": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government"
   },
@@ -332,7 +332,7 @@
    "region": "Middle East",
    "lon": 35.5,
    "lat": 33.85,
-   "headline": "Lebanon: TV reporter hit by rubber bullets live",
+   "headline": "Lebanon: reporter hit by rubber bullets live",
    "status": "reported",
    "source": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air"
   },
@@ -368,7 +368,7 @@
    "region": "Africa",
    "lon": 15,
    "lat": 13.5,
-   "headline": "Niger expels 1,000+ Arab residents to Chad",
+   "headline": "Niger: 1,000+ Arab residents expelled to Chad",
    "status": "reported",
    "source": "https://www.france24.com/en/why-are-niger-s-arab-communities-being-forced-out-of-the-country"
   },
@@ -377,7 +377,7 @@
    "region": "Africa",
    "lon": 3,
    "lat": 36.7,
-   "headline": "UNESCO lists Algeria's zellige; Morocco angry",
+   "headline": "UNESCO zellige listing stirs Algeria-Morocco row",
    "status": "reported",
    "source": "https://www.france24.com/en/unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moroccan-tensions"
   }
