@@ -87,7 +87,13 @@ const ART = {
     <circle cx="48" cy="38" r="22" fill="#fff"/><path d="M48 28 l9 7 -3 10 h-12 l-3 -10z" fill="#222"/>
     ${T(128, 76, 'BRAZIL 2027', 9, '#fff', 'text-anchor="middle"')}`],
 };
-const art = (k, cls) => { const [w, h, f] = ART[k]; return `<svg class="${cls}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice">${f()}</svg>`; };
+// Short card frames crop the drawing; keep the edge that carries a caption.
+const KEEP_BOTTOM = new Set(['roadblock', 'jet', 'village', 'yemen', 'ball']);
+const art = (k, cls) => {
+  const [w, h, f] = ART[k];
+  const fit = KEEP_BOTTOM.has(k) ? 'xMidYMax slice' : ['bitcoin', 'lock'].includes(k) ? 'xMidYMin slice' : 'xMidYMid slice';
+  return `<svg class="${cls}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="${fit}">${f()}</svg>`;
+};
 
 // ---------- world map (rough hand-drawn continents, lon/lat) ----------
 const LAND = [
@@ -128,7 +134,7 @@ const cols = [['Americas', 'Africa'], ['Europe'], ['Middle East', 'Asia & Oceani
 const leadHtml = leads.map((s, i) => `<div class="lead l${i}">
   <div class="pic">${art(s.art, 'art')}<i class="num">${i + 1}</i></div>
   <h2>${esc(s.headline)}</h2><p>${esc(s.sub)}</p>${label(s)}</div>`).join('');
-const cardHtml = cards.map((s) => `<div class="card">${art(s.art, 'art')}<h3>${esc(s.headline)}</h3><p>${esc(s.sub)}</p>${label(s)}</div>`).join('');
+const cardHtml = cards.map((s) => `<div class="card">${art(s.art, 'art')}<h3>${esc(s.headline)}</h3>${label(s)}</div>`).join('');
 const listHtml = cols.map((c) => `<div class="col">${c.filter((r) => regions.includes(r)).map((r) => `<h4>${r}</h4>${list.filter((s) => s.region === r).map((s) => `<div class="li">${chip(s.status)}${esc(s.headline)}</div>`).join('')}`).join('')}</div>`).join('');
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><title>World news, ${wd} ${dm}</title><style>
@@ -148,20 +154,20 @@ body{width:1024px;height:1024px;overflow:hidden;background:#f4f1ea;font-family:U
 .num{position:absolute;left:8px;top:8px;width:30px;height:30px;border-radius:50%;background:#e8333a;color:#fff;font:700 19px/30px Ubuntu;text-align:center;font-style:normal;border:2px solid #fff}
 .l0{width:476px}.l0 .art{height:148px}.l1,.l2{width:250px}.l1 .art,.l2 .art{height:118px}
 .lead h2{font-size:27px;line-height:1.08;margin:7px 10px 3px;letter-spacing:-.3px;text-wrap:balance}
-.l1 h2,.l2 h2{font-size:19.5px}
+.l1 h2,.l2 h2{font-size:23px}
 .lead p{font-size:13.5px;line-height:1.28;color:#333;margin:0 10px 4px}
 .lab{display:flex;align-items:center;gap:4px;font-size:11.5px;color:#555;margin:0 10px}
 .lab b{font-weight:700}
 .cards{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:8px 16px 0}
 .card{position:relative;height:150px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;border-top:3px solid #0d1726}
-.card .art{height:73px}
-.card h3{font-size:14.5px;line-height:1.14;margin:4px 7px 1px;letter-spacing:-.2px;text-wrap:balance}
+.card .art{height:62px}
+.card h3{font-size:16.2px;line-height:1.1;margin:5px 7px 1px;letter-spacing:-.3px;text-wrap:balance}
 .card p{font-size:11.5px;color:#444;margin:0 7px;white-space:nowrap;overflow:hidden}
 .card .lab{position:absolute;bottom:5px;left:0;margin:0 7px;font-size:10.5px}.card .chip{width:13px;height:13px;font-size:10px;line-height:13px}
 .also{padding:7px 16px 0}.also>h5{font-size:14px;letter-spacing:1.5px;border-bottom:2px solid #15181d;padding-bottom:2px;margin-bottom:3px}
 .cols{display:flex;gap:18px}.col{flex:1}
-h4{font-size:11.5px;letter-spacing:1.2px;color:#b3261e;text-transform:uppercase;margin-top:2px}
-.li{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:13.8px;line-height:19.6px}
+h4{font-size:12.5px;letter-spacing:1.2px;color:#b3261e;text-transform:uppercase;margin-top:2px}
+.li{display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:15.5px;line-height:22px;font-weight:500}
 .foot{position:absolute;bottom:4px;left:16px;right:16px;font-size:10px;color:#666}
 </style></head><body>
 <div class="top"><div class="wd">${wd}</div><div class="dm">${dm}</div>
