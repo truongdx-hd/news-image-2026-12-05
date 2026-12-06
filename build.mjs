@@ -186,7 +186,7 @@ ${map()}<div class="mapcap">WHERE IT HAPPENED · 1-3 = TOP STORIES</div></div>
 <div class="leads">${leadHtml}</div>
 <div class="cards">${cardHtml}</div>
 <div class="also"><h5>ALSO ON ${wd} ${dm.replace(/ \d{4}$/, '')}</h5><div class="cols">${listHtml}</div></div>
-<div class="foot">Covers events of ${title(wd)} ${title(dm)} in any time zone, or first reported that day. Sources: BBC, Al Jazeera, DW, France 24, AP, AFP, CNBC, NPR, NYT (links in data/stories.json).</div>
+<div class="foot">Covers events of ${title(wd)} ${title(dm)} in any time zone, or first reported that day. Sources: BBC, Al Jazeera, DW, France 24, AP, AFP, CNBC, NPR, NYT.</div>
 </body></html>`;
 writeFileSync(`${dir}/page.html`, html);
 console.log(`page.html: ${S.length} stories, ${leads.length + cards.length} illustrated`);
