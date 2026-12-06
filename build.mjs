@@ -19,15 +19,25 @@ const smoke = (x, y, s = 1) => `<g fill="#555" opacity=".8"><circle cx="${x}" cy
 const flame = (x, y, s = 1) => `<path d="M${x} ${y}c${-8 * s} ${-6 * s} ${-4 * s} ${-14 * s} 0 ${-20 * s}c${1 * s} ${6 * s} ${8 * s} ${8 * s} ${6 * s} ${14 * s}c${-1 * s} ${4 * s} ${-3 * s} ${6 * s} ${-6 * s} ${6 * s}z" fill="#ff8a1c"/><path d="M${x} ${y}c${-3 * s} ${-3 * s} ${-2 * s} ${-7 * s} 0 ${-10 * s}c${1 * s} ${4 * s} ${4 * s} ${5 * s} ${2 * s} ${8 * s}z" fill="#ffd54a"/>`;
 
 const ART = {
-  mine: [320, 100, () => `${sky('#f3a65a', '#fbe0b0')}
-    <path d="M0 70 L40 38 L70 55 L110 22 L150 52 L190 30 L240 64 L320 40 V100 H0z" fill="#a0673a"/>
-    <path d="M0 82 L60 66 L130 78 L200 62 L320 76 V100 H0z" fill="#7a4a26"/>
-    <g stroke="#2b2b2b" stroke-width="3" fill="none"><path d="M120 80 L132 34 L144 80 M124 64 H140 M127 50 H137"/><path d="M144 46 L200 74"/></g>
-    <circle cx="132" cy="32" r="5" fill="#2b2b2b"/><rect x="150" y="70" width="40" height="12" fill="#3d3d3d"/>
-    ${smoke(176, 58, 1.3)}${smoke(96, 62, 1)}
-    <rect x="214" y="10" width="98" height="80" rx="6" fill="#1a1a1a" opacity=".86"/>
-    ${T(263, 62, '8', 52, '#ffd23f', 'text-anchor="middle"')}${T(263, 82, 'KILLED', 13, '#fff', 'text-anchor="middle"')}
-    ${T(8, 94, 'REKO DIQ MINE · BALOCHISTAN', 10, '#fff')}`],
+  strike: [320, 100, () => `${sky('#0f1830', '#5a3a4a')}
+    ${[[0, 46, 34], [38, 60, 26], [68, 36, 30], [150, 52, 36], [190, 66, 24]].map(([x, y, w]) => `<rect x="${x}" y="${y}" width="${w}" height="${100 - y}" fill="#1b1f2b"/>${[0, 1, 2].map((i) => `<rect x="${x + 5 + i * 8}" y="${y + 8}" width="4" height="5" fill="#ffd66b"/>`).join('')}`).join('')}
+    <rect x="102" y="44" width="44" height="56" fill="#2a2430"/>${flame(114, 58, 1.2)}${flame(130, 52, 1.6)}${smoke(126, 30, 1.2)}
+    <path d="M10 8 L92 34" stroke="#ffb070" stroke-width="2" stroke-dasharray="8 4"/><path d="M96 35 l-14 -1 5 -9z" fill="#eee"/>
+    <rect x="224" y="10" width="90" height="80" rx="6" fill="#000" opacity=".82"/>
+    ${T(269, 62, '12+', 44, '#ffd23f', 'text-anchor="middle"')}${T(269, 82, 'KILLED', 13, '#fff', 'text-anchor="middle"')}
+    ${T(8, 94, 'KYIV AND OTHER CITIES · UKRAINE', 10, '#fff')}`],
+  mine: [160, 80, () => `${sky('#f3a65a', '#fbe0b0')}
+    <path d="M0 52 L30 30 L52 44 L84 20 L112 42 L136 30 L160 44 V80 H0z" fill="#a0673a"/><path d="M0 64 L50 54 L100 64 L160 56 V80 H0z" fill="#7a4a26"/>
+    <g stroke="#2b2b2b" stroke-width="3" fill="none"><path d="M60 66 L72 22 L84 66 M64 50 H80 M67 36 H77"/><path d="M84 32 L124 60"/></g>
+    <circle cx="72" cy="20" r="4" fill="#2b2b2b"/>${smoke(104, 46, 1)}${smoke(26, 50, .8)}
+    ${T(80, 76, 'BALOCHISTAN', 10, '#fff', 'text-anchor="middle"')}`],
+  tents: [160, 80, () => `${sky('#566475', '#97a6b5')}
+    ${Array.from({ length: 14 }, (_, i) => `<path d="M${8 + i * 11} ${4 + (i % 3) * 7} l-5 12" stroke="#dce8f5" stroke-width="1.4"/>`).join('')}
+    ${[24, 68, 112, 150].map((x, i) => `<path d="M${x - 21} 64 L${x} ${34 + (i % 2) * 5} L${x + 21} 64z" fill="${i % 2 ? '#e8e2d2' : '#cfc6ad'}"/><path d="M${x - 5} 64 L${x} 50 L${x + 5} 64z" fill="#4a4436"/>`).join('')}
+    <path d="M0 60 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 V80 H0z" fill="#3f6f8f"/>${T(6, 76, 'GAZA', 10)}`],
+  tanker: [160, 80, () => `${sky('#d98b52', '#f4d3a0')}<rect y="56" width="160" height="24" fill="#27566f"/>
+    <path d="M18 46 H126 L116 62 H30z" fill="#7c2d2d"/><rect x="24" y="30" width="20" height="16" fill="#e8e8e8"/><path d="M50 42 H114" stroke="#333" stroke-width="4"/>
+    ${flame(78, 46, 1.2)}${flame(94, 46, .9)}${smoke(80, 22, 1.1)}${T(6, 76, 'HORMUZ', 10)}`],
   gavel: [160, 80, () => `<rect width="160" height="80" fill="#1f2a3a"/>
     <g transform="rotate(-30 46 40)"><rect x="22" y="24" width="44" height="18" rx="4" fill="#9a6a3c"/><rect x="40" y="40" width="7" height="34" fill="#7a5230"/></g>
     <rect x="18" y="66" width="52" height="7" rx="2" fill="#7a5230"/>
@@ -44,7 +54,7 @@ const ART = {
     ${T(80, 18, 'DOHA FORUM', 11, '#fff', 'text-anchor="middle"')}
     <path d="M56 80 L62 44 H98 L104 80z" fill="#c9d3dd"/><rect x="58" y="40" width="44" height="7" fill="#e7edf2"/>
     <path d="M74 40 L70 28 M86 40 L90 28" stroke="#222" stroke-width="2"/><circle cx="70" cy="27" r="3" fill="#222"/><circle cx="90" cy="27" r="3" fill="#222"/>
-    ${T(80, 66, 'MI6', 12, '#14324f', 'text-anchor="middle"')}`],
+    ${T(80, 66, 'QATAR', 10, '#14324f', 'text-anchor="middle"')}`],
   jet: [160, 80, () => `${sky('#8fb8d8', '#d8e8f3')}<rect y="56" width="160" height="24" fill="#2c6a96"/>
     <path d="M0 56 Q20 46 46 52 L70 56z" fill="#c8a978"/>
     <g transform="translate(70 30) rotate(28)" fill="#555"><path d="M-30 0 L22 -3 L30 0 L22 3z"/><path d="M-4 -2 L-16 -18 L-10 -18 L6 -2z M-4 2 L-16 18 L-10 18 L6 2z"/><path d="M-26 -1 L-32 -9 L-28 -9 L-22 -1z"/></g>
@@ -88,7 +98,7 @@ const ART = {
     ${T(128, 76, 'BRAZIL 2027', 9, '#fff', 'text-anchor="middle"')}`],
 };
 // Short card frames crop the drawing; keep the edge that carries a caption.
-const KEEP_BOTTOM = new Set(['roadblock', 'jet', 'village', 'yemen', 'ball']);
+const KEEP_BOTTOM = new Set(['roadblock', 'village', 'yemen', 'ball', 'tents', 'tanker', 'gavel']);
 const art = (k, cls) => {
   const [w, h, f] = ART[k];
   const fit = KEEP_BOTTOM.has(k) ? 'xMidYMax slice' : ['bitcoin', 'lock'].includes(k) ? 'xMidYMin slice' : 'xMidYMid slice';
@@ -155,19 +165,19 @@ body{width:1024px;height:1024px;overflow:hidden;background:#f4f1ea;font-family:U
 .l0{width:476px}.l0 .art{height:148px}.l1,.l2{width:250px}.l1 .art,.l2 .art{height:118px}
 .lead h2{font-size:27px;line-height:1.08;margin:7px 10px 3px;letter-spacing:-.3px;text-wrap:balance}
 .l1 h2,.l2 h2{font-size:23px}
-.lead p{font-size:13.5px;line-height:1.28;color:#333;margin:0 10px 4px}
+.lead p{font-size:15.5px;line-height:1.24;color:#222;margin:0 10px 4px}
 .lab{display:flex;align-items:center;gap:4px;font-size:11.5px;color:#555;margin:0 10px}
 .lab b{font-weight:700}
 .cards{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:8px 16px 0}
-.card{position:relative;height:150px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;border-top:3px solid #0d1726}
-.card .art{height:62px}
-.card h3{font-size:16.2px;line-height:1.1;margin:5px 7px 1px;letter-spacing:-.3px;text-wrap:balance}
+.card{position:relative;height:157px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;border-top:3px solid #0d1726}
+.card .art{height:73px}
+.card h3{font-size:16.8px;line-height:1.08;margin:4px 7px 1px;letter-spacing:-.4px;text-wrap:balance}
 .card p{font-size:11.5px;color:#444;margin:0 7px;white-space:nowrap;overflow:hidden}
 .card .lab{position:absolute;bottom:5px;left:0;margin:0 7px;font-size:10.5px}.card .chip{width:13px;height:13px;font-size:10px;line-height:13px}
 .also{padding:7px 16px 0}.also>h5{font-size:14px;letter-spacing:1.5px;border-bottom:2px solid #15181d;padding-bottom:2px;margin-bottom:3px}
 .cols{display:flex;gap:18px}.col{flex:1}
 h4{font-size:12.5px;letter-spacing:1.2px;color:#b3261e;text-transform:uppercase;margin-top:2px}
-.li{display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:15.5px;line-height:22px;font-weight:500}
+.li{display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:15.5px;line-height:21px;font-weight:500}
 .foot{position:absolute;bottom:4px;left:16px;right:16px;font-size:10px;color:#666}
 </style></head><body>
 <div class="top"><div class="wd">${wd}</div><div class="dm">${dm}</div>

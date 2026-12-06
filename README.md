@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261205/truongdx-hd/news-image-2026-12-05/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/truongdx-hd/news-image-2026-12-05/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-One square page summing up what happened in the world on Saturday, 5 December 2026. It has 40 headlines, 15 of them with a drawing, a small map of where things happened, and a tag on each item saying how solid it is: confirmed, official, reported or claim.
+One square page summing up what happened in the world on Saturday, 5 December 2026. It has 36 headlines, 15 of them with a drawing, a small map of where things happened, and a tag on each item saying how solid it is: confirmed, official, reported or claim.
 
 How it is made:
 
