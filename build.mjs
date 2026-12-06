@@ -98,7 +98,7 @@ const ART = {
     ${T(128, 76, 'BRAZIL 2027', 9, '#fff', 'text-anchor="middle"')}`],
 };
 // Short card frames crop the drawing; keep the edge that carries a caption.
-const KEEP_BOTTOM = new Set(['roadblock', 'village', 'yemen', 'ball', 'tents', 'tanker', 'gavel']);
+const KEEP_BOTTOM = new Set(['roadblock', 'village', 'yemen', 'ball', 'tents', 'tanker', 'gavel', 'mine']);
 const art = (k, cls) => {
   const [w, h, f] = ART[k];
   const fit = KEEP_BOTTOM.has(k) ? 'xMidYMax slice' : ['bitcoin', 'lock'].includes(k) ? 'xMidYMin slice' : 'xMidYMid slice';
@@ -144,35 +144,35 @@ const cols = [['Americas', 'Africa'], ['Europe'], ['Middle East', 'Asia & Oceani
 const leadHtml = leads.map((s, i) => `<div class="lead l${i}">
   <div class="pic">${art(s.art, 'art')}<i class="num">${i + 1}</i></div>
   <h2>${esc(s.headline)}</h2><p>${esc(s.sub)}</p>${label(s)}</div>`).join('');
-const cardHtml = cards.map((s) => `<div class="card">${art(s.art, 'art')}<h3>${esc(s.headline)}</h3>${label(s)}</div>`).join('');
+const cardHtml = cards.map((s) => `<div class="card">${art(s.art, 'art')}<h3>${esc(s.headline)}</h3><p>${esc(s.sub)}</p>${label(s)}</div>`).join('');
 const listHtml = cols.map((c) => `<div class="col">${c.filter((r) => regions.includes(r)).map((r) => `<h4>${r}</h4>${list.filter((s) => s.region === r).map((s) => `<div class="li">${chip(s.status)}${esc(s.headline)}</div>`).join('')}`).join('')}</div>`).join('');
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><title>World news, ${wd} ${dm}</title><style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{width:1024px;height:1024px;overflow:hidden;background:#f4f1ea;font-family:Ubuntu,'DejaVu Sans',sans-serif;color:#15181d}
-.top{height:176px;background:#0d1726;color:#fff;position:relative;padding:10px 18px}
-.wd{font:700 50px/1 'Liberation Sans Narrow','Ubuntu',sans-serif;color:#ffd23f;letter-spacing:2px}
-.dm{font:700 92px/0.95 'Liberation Sans Narrow','Ubuntu',sans-serif;letter-spacing:1px;margin-top:2px}
+.top{height:158px;background:#0d1726;color:#fff;position:relative;padding:7px 18px}
+.wd{font:700 42px/1 'Liberation Sans Narrow','Ubuntu',sans-serif;color:#ffd23f;letter-spacing:2px}
+.dm{font:700 82px/0.95 'Liberation Sans Narrow','Ubuntu',sans-serif;letter-spacing:1px;margin-top:1px}
 .tag{font-size:14px;font-weight:700;letter-spacing:1.2px;color:#a9bdd3;margin-top:6px;display:flex;gap:14px;align-items:center}
 .tag span{display:flex;align-items:center;gap:4px;letter-spacing:0;color:#fff;font-weight:500}
-.map{position:absolute;right:14px;top:12px;width:330px;height:132px}
-.mapcap{position:absolute;right:16px;top:150px;font-size:11px;color:#a9bdd3;font-weight:700;letter-spacing:1px}
+.map{position:absolute;right:14px;top:6px;width:330px;height:128px}
+.mapcap{position:absolute;right:16px;top:138px;font-size:11px;color:#a9bdd3;font-weight:700;letter-spacing:1px}
 .chip{display:inline-flex;width:15px;height:15px;border-radius:3px;color:#fff;font:700 11px/15px Ubuntu,sans-serif;justify-content:center;font-style:normal;flex:none}
 .leads{display:flex;gap:10px;padding:10px 16px 0}
 .lead{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;padding-bottom:6px}
 .lead .pic{position:relative}.art{display:block;width:100%}
 .num{position:absolute;left:8px;top:8px;width:30px;height:30px;border-radius:50%;background:#e8333a;color:#fff;font:700 19px/30px Ubuntu;text-align:center;font-style:normal;border:2px solid #fff}
-.l0{width:476px}.l0 .art{height:148px}.l1,.l2{width:250px}.l1 .art,.l2 .art{height:118px}
+.l0{width:476px}.l0 .art{height:132px}.l1,.l2{width:250px}.l1 .art,.l2 .art{height:100px}
 .lead h2{font-size:27px;line-height:1.08;margin:7px 10px 3px;letter-spacing:-.3px;text-wrap:balance}
 .l1 h2,.l2 h2{font-size:23px}
 .lead p{font-size:15.5px;line-height:1.24;color:#222;margin:0 10px 4px}
 .lab{display:flex;align-items:center;gap:4px;font-size:11.5px;color:#555;margin:0 10px}
 .lab b{font-weight:700}
 .cards{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:8px 16px 0}
-.card{position:relative;height:157px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;border-top:3px solid #0d1726}
-.card .art{height:73px}
+.card{position:relative;height:187px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;border-top:3px solid #0d1726}
+.card .art{height:68px}
 .card h3{font-size:16.8px;line-height:1.08;margin:4px 7px 1px;letter-spacing:-.4px;text-wrap:balance}
-.card p{font-size:11.5px;color:#444;margin:0 7px;white-space:nowrap;overflow:hidden}
+.card p{font-size:12.3px;line-height:1.18;color:#333;margin:2px 7px 0}
 .card .lab{position:absolute;bottom:5px;left:0;margin:0 7px;font-size:10.5px}.card .chip{width:13px;height:13px;font-size:10px;line-height:13px}
 .also{padding:7px 16px 0}.also>h5{font-size:14px;letter-spacing:1.5px;border-bottom:2px solid #15181d;padding-bottom:2px;margin-bottom:3px}
 .cols{display:flex;gap:18px}.col{flex:1}
