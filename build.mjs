@@ -172,13 +172,13 @@ body{width:1024px;height:1024px;overflow:hidden;background:#f4f1ea;font-family:U
 .card{position:relative;height:187px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px #0002;border-top:3px solid #0d1726}
 .card .art{height:68px}
 .card h3{font-size:16.8px;line-height:1.08;margin:4px 7px 1px;letter-spacing:-.4px;text-wrap:balance}
-.card p{font-size:12.3px;line-height:1.18;color:#333;margin:2px 7px 0}
-.card .lab{position:absolute;bottom:5px;left:0;margin:0 7px;font-size:10.5px}.card .chip{width:13px;height:13px;font-size:10px;line-height:13px}
+.card p{font-size:13.6px;line-height:1.16;color:#333;margin:2px 7px 0}
+.card .lab{position:absolute;bottom:5px;left:0;margin:0 7px;font-size:11.5px}.card .chip{width:13px;height:13px;font-size:10px;line-height:13px}
 .also{padding:7px 16px 0}.also>h5{font-size:14px;letter-spacing:1.5px;border-bottom:2px solid #15181d;padding-bottom:2px;margin-bottom:3px}
 .cols{display:flex;gap:18px}.col{flex:1}
 h4{font-size:12.5px;letter-spacing:1.2px;color:#b3261e;text-transform:uppercase;margin-top:2px}
 .li{display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:15.5px;line-height:21px;font-weight:500}
-.foot{position:absolute;bottom:4px;left:16px;right:16px;font-size:10px;color:#666}
+.foot{position:absolute;bottom:4px;left:16px;right:16px;font-size:11px;color:#666}
 </style></head><body>
 <div class="top"><div class="wd">${wd}</div><div class="dm">${dm}</div>
 <div class="tag">THE WORLD'S NEWS IN ONE PICTURE · ${S.length} STORIES ${Object.entries(ST).map(([k]) => `<span>${chip(k)}${k}</span>`).join('')}</div>
